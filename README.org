@@ -46,7 +46,9 @@ encoding, an error will result.
   - Guile 3.0 or later (probably called =guile= in your distro's
     package manager)
   - (optional) An image conversion program to convert images in common
-    formats (JPEG, PNG, etc.) into PPM images. Netpbm,
+    formats (JPEG, PNG, etc.) into PPM images. Netpbm, ImageMagick,
+    and GIMP will all work (but you may have to strip comments out for
+    some of these).
 
 * Usage
 
